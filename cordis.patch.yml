@@ -1,0 +1,10 @@
+# 遐蝶（Castorice）主题插件组合补丁。
+#
+# dsh plugin 安装后，dsh.profile.bundles 会把本包声明为组合包，
+# 该 patch 作为一层 insert 并入 profile：插入一行客户端插件行，
+# 由 client-modules 的 node 半部扫描到 dsh.client 声明后，
+# 将 exports["./client"] 的 lib/client.js 作为浏览器端 bundle 提供。
+
+- insert:
+    - id: theme-castorice
+      name: 'dsh-theme-castorice'
